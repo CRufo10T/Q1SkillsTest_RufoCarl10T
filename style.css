@@ -1,10 +1,20 @@
-.navbar-brand img{
-	width: 50px;
+.navbar-brand img {
+  width: 50px;
 }
-body{
-    background-color: #44CF6C;
+
+body {
+  background-color: #44CF6C;
 }
+
 .col-md-3 form {
-   margin-left:450px;
-   margin-right:450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  gap: 10px; 
+}
+
+.col-md-3 form div {
+  display: flex;
+  align-items: center;
+  gap: 8px; 
 }
