@@ -4,6 +4,8 @@
 body{
     background-color: #44CF6C;
 }
-.col-md-3{
-	text-align: center;
+.col-md-3 form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
